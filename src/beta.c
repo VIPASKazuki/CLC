@@ -14,8 +14,8 @@ int main(int argc, char *argv[]) {
 	double total;
 
 	if (argc != 4) {
-		printf("USAGE: ./[PROGRAM] [O] [N1] [N2]\n");
-		printf("-help -nn1 -nn2, for HELP MENU\n");
+		puts("USAGE: ./[PROGRAM] [O] [N1] [N2]");
+		puts("-help -nn1 -nn2, for HELP MENU");
 		return 1;
 	}
 
@@ -26,7 +26,6 @@ int main(int argc, char *argv[]) {
 
 		//return a + b;
 		total = a + b;
-		printf("ADDED SUCCESSFULLY.\n");
 		printf("TOTAL: %f\n", total);
 	}
 
@@ -34,30 +33,27 @@ int main(int argc, char *argv[]) {
 		double a = atoi(argv[2]);
 		double b = atoi(argv[3]);
 
-		return a - b;
-		/*total = a - b;
+		total = a - b;
 		printf("SUBTRACTED SUCCESSFULLY.\n");
-		printf("TOTAL: %f\n", total);*/
+		printf("TOTAL: %f\n", total);
 	}
 
 	else if (strcmp(argv[1], "-div") == 0) {
 		double a = atoi(argv[2]);
 		double b = atoi(argv[3]);
 
-		return a / b;
-		/*total = a / b;
+		total = a / b;
 		printf("DIVISED SUCCESSFULLY\n");
-		printf("%f\n", total);*/
+		printf("%f\n", total);
 	}
 
 	else if (strcmp(argv[1], "-mul") == 0) {
 		double a = atoi(argv[2]);
 		double b = atoi(argv[3]);
 
-		return a * b;
-		/*total = a * b;
+		total = a * b;
 		printf("MULTIPLIED SUCCESSFULLY.\n");
-		printf("%f\n", total);*/
+		printf("%f\n", total);
 	}
 
 	else if (strcmp(argv[1], "-help") == 0 || strcmp(argv[2], "-nn1") == 0 || strcmp(argv[3], "-nn3") == 0) {
