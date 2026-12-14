@@ -26,7 +26,7 @@ int main(int argc, char *argv[]) {
 
 	//return a + b;
 	total = a + b;
-	printf("TOTAL: %f\n", total);
+	printf("TOTAL: %.3f\n", total);
     }
 
     else if (strcmp(argv[1], "-sub") == 0) {
@@ -35,7 +35,7 @@ int main(int argc, char *argv[]) {
 
 	total = a - b;
 	printf("SUBTRACTED SUCCESSFULLY.\n");
-	printf("TOTAL: %f\n", total);
+	printf("TOTAL: %.3f\n", total);
     }
 
     else if (strcmp(argv[1], "-div") == 0) {
@@ -44,7 +44,7 @@ int main(int argc, char *argv[]) {
 
 	total = a / b;
 	printf("DIVISED SUCCESSFULLY\n");
-	printf("%f\n", total);
+	printf("TOTAL: %.3f\n", total);
     }
 
     else if (strcmp(argv[1], "-mul") == 0) {
@@ -53,7 +53,7 @@ int main(int argc, char *argv[]) {
 
 	total = a * b;
 	printf("MULTIPLIED SUCCESSFULLY.\n");
-	printf("%f\n", total);
+	printf("TOTAL: %.3f\n", total);
     }
 
     else if (strcmp(argv[1], "-help") == 0 || strcmp(argv[2], "-nn1") == 0 || strcmp(argv[3], "-nn3") == 0) {
